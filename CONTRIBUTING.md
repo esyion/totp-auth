@@ -75,4 +75,4 @@ git push --follow-tags
 
 ## License
 
-贡献的代码将随本项目以 [MITNC-1.0](LICENSE) 许可证发布。
+贡献的代码将随本项目以 [MIT](LICENSE) 许可证发布。

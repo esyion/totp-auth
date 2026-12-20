@@ -36,7 +36,7 @@
     "rfc4226"
   ],
   "author": "esyion",
-  "license": "SEE LICENSE IN LICENSE",
+  "license": "MIT",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/esyion/totp-auth.git"
