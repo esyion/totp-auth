@@ -1,7 +1,7 @@
 # @esyion/totp-auth
 
 [![npm version](https://badge.fury.io/js/@esyion%2Ftotp-auth.svg)](https://www.npmjs.com/package/@esyion/totp-auth)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-yellow.svg)](LICENSE)
 
 基于 RFC 6238/4226 标准的 TOTP/HOTP 实现，兼容 Google Authenticator，同时输出 ESM 和 CommonJS 双格式，零运行时依赖。
 ## 特性
@@ -209,4 +209,4 @@ npm publish --access public
 
 ## 许可证
 
-MIT License
+MIT + NO CLAUDE License (MITNC-1.0)
